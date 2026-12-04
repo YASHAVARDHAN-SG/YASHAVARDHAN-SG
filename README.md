@@ -1,4 +1,4 @@
-<h1># Hi 👋, I'm Yashavardhan SG</h1>
+<h1> Hi 👋, I'm Yashavardhan SG</h1>
 
 <h3 align="center">🚀 DEVOPS ENGINEER | CLOUD ENTHUSIAST | AUTOMATION LEARNER</h3>
 
