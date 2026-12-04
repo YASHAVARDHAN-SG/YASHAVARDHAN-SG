@@ -104,8 +104,11 @@
 ## 📊 My GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YASHAVARDHAN-SG&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YASHAVARDHAN-SG&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=YASHAVARDHAN-SG&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YASHAVARDHAN-SG&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 </p>
 
 ---
@@ -118,10 +121,12 @@
 
 ---
 
-## 📈 Contribution Graph
+## 🔥 My Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YASHAVARDHAN-SG&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <a href="https://github.com/YASHAVARDHAN-SG">
+    <img src="https://img.shields.io/badge/GitHub-View%20My%20Contributions-181717?style=for-the-badge&logo=github" alt="View GitHub Contributions"/>
+  </a>
 </p>
 
 ---
