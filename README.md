@@ -67,7 +67,13 @@
   <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Monitoring tools"/>
 </p>
 
-**Additional Tools:** Splunk, New Relic, BigPanda, Cacti, CloudWatch, SonarQube, Trivy, ServiceNow.
+📊 Monitoring, Observability & IT Operations
+
+<p align="left">   <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk"/>   <img src="https://img.shields.io/badge/New%20Relic-008C99?style=for-the-badge&logo=newrelic&logoColor=white" alt="New Relic"/>   <img src="https://img.shields.io/badge/BigPanda-5B4BDB?style=for-the-badge&logoColor=white" alt="BigPanda"/>   <img src="https://img.shields.io/badge/Cacti-2496ED?style=for-the-badge&logoColor=white" alt="Cacti"/>   <img src="https://img.shields.io/badge/Amazon%20CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon CloudWatch"/> </p>
+
+🔐 DevSecOps & IT Service Management
+
+<p align="left">   <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/>   <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white" alt="Trivy"/>   <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow"/> </p>
 
 ---
 
