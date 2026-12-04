@@ -1,35 +1,118 @@
+# Hi 👋, I'm Yashavardhan SG
 
+\<h3 align="center">🚀 DEVOPS ENGINEER | CLOUD ENTHUSIAST | AUTOMATION LEARNER\</h3>
 
+\<h3 align="center">THIRSTY FOR KNOWLEDGE 💡\</h3>
 
-<h1 align="center">Hi  👋, I'm YASHAVARDHAN SG </h1>
-<h3 align="center"color="green"> THIRSTY FOR THE KNOWLEDGE </h3>
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
+\<p align="center">
+&#x20; \<img src="[https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif](https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif)" width="180" alt="Developer working on laptop"/>
+\</p>
 
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YASHAVARDHAN-SG&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=YASHAVARDHAN-SG\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views"/>
+\</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=YASHAVARDHAN-SG&label=Profile%20views&color=0e75b6&style=flat" alt="yashavardhansg" /> </p>
+- 🔭 I'm currently working on **DevOps, Cloud Infrastructure and Automation Projects**
+- 🌱 I'm learning **AWS, Kubernetes, Terraform, Ansible and CI/CD**
+- 💻 I have experience in **Service Operations, Monitoring, Alert Handling and Incident Management**
+- ⚙️ Building hands-on projects using **Docker, Jenkins, GitHub Actions and AWS**
+- 📚 Documenting my DevOps learning journey with practical labs and real-world examples
+- 🎯 My goal is to become a skilled **DevOps / SRE Engineer**
+- 📫 Reach me at: [**yashavardhansg@gmail.com**](mailto\:yashavardhansg@gmail.com)
 
-- 🔭 I’m currently working on **Course in for the Full stack Development**
+---
 
-- 🌱 I’m currently learning **Advanced Java, Data structure and alogithms and Javascript**
+## 🤝 Connect with me
 
-- 💬 Ask me about **C, Java, HTML and CSS**
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" height="40" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/YASHAVARDHAN-SG](https://github.com/YASHAVARDHAN-SG)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" height="40" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
-- 📫 How to reach me **yashavardhansg@gmail.com**
+---
 
+## 🛠️ Languages and Tools
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/yashavardhan-sg-781594213" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="yashavardhansg" height="30" width="40" /></a>
-<a href="https://instagram.com/_yash_sg_32?igshid=MzNlNGNkZWQ4Mg==" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_yash_sg_32" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/yashavardhan_s" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="yashavardhansg" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/4al20is041?hr_r=1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="yashavardhansg" height="30" width="40" /></a>
-<a href="https://leetcode.com/Yashu_32" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yashavardhansg" height="30" width="40" /></a>
-</p>
+### ☁️ Cloud & Infrastructure
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>  </p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws,azure,terraform](https://skillicons.dev/icons?i=aws,azure,terraform)" alt="Cloud and Infrastructure"/> \</p>
 
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=yashavardhan-sg&theme=synthwave)](https://git.io/streak-stats)
+### 🐳 Containers & Orchestration
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" alt="Containers"/>
+\</p>
+
+### ⚙️ CI/CD & Automation
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=jenkins,githubactions,ansible,git,github](https://skillicons.dev/icons?i=jenkins,githubactions,ansible,git,github)" alt="CI CD tools"/>
+\</p>
+
+### 💻 Programming & Operating Systems
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux,bash,python,java](https://skillicons.dev/icons?i=linux,bash,python,java)" alt="Programming and operating systems"/> \</p>
+
+### 📊 Monitoring & Observability
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=prometheus,grafana](https://skillicons.dev/icons?i=prometheus,grafana)" alt="Monitoring tools"/>
+\</p>
+
+**Additional Tools:** Splunk, New Relic, BigPanda, Cacti, CloudWatch, SonarQube, Trivy, ServiceNow.
+
+---
+
+## 🚀 Featured DevOps Projects
+
+| Project                         | Technologies                                |
+| ------------------------------- | ------------------------------------------- |
+| AWS Portfolio CI/CD Deployment  | AWS, GitHub Actions, Docker, ECR, EC2, OIDC |
+| Car Rental CI/CD Pipeline       | CircleCI, Docker, AWS, SonarQube, Trivy     |
+| AWS Infrastructure Automation   | Terraform, AWS, VPC, EC2                    |
+| Ansible Multi-Server Automation | Ansible, Linux, Ubuntu, Jinja2              |
+| AWS MailMatrix                  | Lambda, Python, S3, SES, IAM                |
+
+🔗 **Explore my repositories:** [GitHub Projects](https://github.com/YASHAVARDHAN-SG?tab=repositories)
+
+---
+
+## 📚 DevOps Knowledge Hub
+
+I'm continuously learning, practicing and documenting:
+
+- 🐧 Linux Administration & Troubleshooting
+- ☁️ AWS Cloud & Architecture
+- 🐳 Docker & Containerization
+- ☸️ Kubernetes & Container Orchestration
+- 🏗️ Terraform & Infrastructure as Code
+- ⚙️ Ansible & Configuration Management
+- 🔄 Jenkins, GitHub Actions & CircleCI
+- 📈 Prometheus, Grafana & Observability
+- 🔐 DevSecOps & Security Automation
+- 🌐 Networking & Cloud Fundamentals
+- 🐍 Python & Bash Scripting
+
+---
+
+## 📊 My GitHub Stats
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YASHAVARDHAN-SG&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YASHAVARDHAN-SG\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YASHAVARDHAN-SG&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YASHAVARDHAN-SG\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YASHAVARDHAN-SG&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YASHAVARDHAN-SG\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
+
+---
+
+## 🔥 Contribution Graph
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YASHAVARDHAN-SG&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YASHAVARDHAN-SG\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/> \</p>
+
+---
+
+### 💡 "Learn. Build. Automate. Deploy. Monitor. Repeat."
+
+\<p align="center">   ⭐ Thanks for visiting my profile! Let's connect and grow together in the DevOps world. \</p>
